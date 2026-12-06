@@ -20,6 +20,9 @@ A Python-based digital signal processing (DSP) prototype that turns stereo audio
 ▼ <br>
 [16-bit WAV Export] ◄── [Peak Normalization] ◄── [Multi-Tap Reverb + LPF]
 
-## Coming Soon
+## Audio Library
 
-A collection of 'input-output' audio files to exemplify the code's effect on audio files. (Please Listen Through Headphones)
+A collection of 'input-output' audio files to exemplify the code's effect on audio files are under the folder 'Audio Files'. (Please Listen Through Headphones)
+
+Audio Files/Raw: Raw Sound without any effects
+Audio Files/Enhanced: Enhanced Sound post applied effects  
